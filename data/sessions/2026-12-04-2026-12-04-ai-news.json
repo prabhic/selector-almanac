@@ -1,0 +1,299 @@
+{
+  "id": "2026-12-04-2026-12-04-ai-news",
+  "date": "2026-12-04",
+  "title": "AI-News",
+  "series": "ai-weekly",
+  "topics": [
+    "claude",
+    "openai",
+    "google",
+    "open-models",
+    "benchmarks",
+    "data-engineering",
+    "agents",
+    "coding",
+    "rag",
+    "multimodal",
+    "infra"
+  ],
+  "video": null,
+  "deck": {
+    "path": "2026/2026-12-04-AI-News.pptx",
+    "filename": "2026-12-04-AI-News.pptx",
+    "title": "AI-News",
+    "githubUrl": "https://github.com/lselector/seminar/blob/master/2026/2026-12-04-AI-News.pptx",
+    "rawUrl": "https://raw.githubusercontent.com/lselector/seminar/master/2026/2026-12-04-AI-News.pptx"
+  },
+  "match": {
+    "confidence": "deck-only",
+    "method": "unmatched"
+  },
+  "chapters": [],
+  "slides": [
+    {
+      "index": 1,
+      "title": "AI News - Dec 4, 2026 A 24KB",
+      "text": "AI News - Dec 4, 2026 A 24KB OS boots in 0.1 sec and runs the LLM 54% faster LM Arena Leaderboard Artificial Analysis Intelligence Index Microsoft Freehand beats Claude Code AgentOpt Series - Microsoft Research GPT-6.2 Astra Blocks Distillation Claude Code \"Code Mode\" OpenCode Browse 0.1.0 Amazon Ergo Open-Weight AI Model Alibaba Qwen 4 35B-A3B for local agents Gemini Robotics 2.5: 96% Factory Run CLI-Anything: Agent-Ready Software Nvidia GTC Conference Nov 30 - Dec 3 Bare-Metal Qwen3 in 24KB Assembly OS Gemini Tool Retrieval + Code Mode Use Gemini 4 Neon to Configure Claude Code Musk's Grockbot Hands Tasks to Rival AIs MCP's Evolution: Docs, Skills, Agentic Servers When To Create an MCP Server 2027 Developer Tech Trends - @Fireship MCP Skills, Tasks, Elicitation Z.ai GLM-5.4 Loops Layers Twice Hermes Agent 24/7 on Hostinger Bend 2 - Laws Block AI Bugs OpenAI Proposes Superintelligence Caps Plato's Key: LLMs Share Representations Discovery Loop Raises $1.2B Seed DeepMind CellGemma for Drug Screening Meta Muse Charm Goes on Sale Claude Security Plugin Agent Memory - Raw Logs Win NSA: Move to Post-Quantum Crypto Now OpenAI Dots Agents on $20 Plus AWS: Claude and OpenAI Models On-Prem Gemini 4 Live and Live Translate AI Cyberattacks Swamp Defenders DoorDash: 98% Cheaper LLM Search MiniMax M4 - 2.74T-params multimodal model FLUX 3.1 Image in 3 Seconds PixelRAG: Screenshot Retrieval Cognition (Devin) raises $3B+ at a $78B valuation Geoffrey Hinton: AI Will Replace Workers Jobs & Layoffs OpenAI Killed Distillation Attacks"
+    },
+    {
+      "index": 2,
+      "title": "Starting Elo rating = 1000 https://en.wikipedia.org/wiki/Elo_rating_system \"LM Arena\"",
+      "text": "Starting Elo rating = 1000 https://en.wikipedia.org/wiki/Elo_rating_system \"LM Arena\" Leaderboard LM Arena Text https://lmarena.ai/leaderboard/text LM Arena Coding https://lmarena.ai/leaderboard/text/coding Data for Nov 22 ■ Claude ■ Gemini ■ OpenAI ■ Open Source Claude Fable 5.2 Claude Opus 5.5 Claude Sonnet 5.5 Claude Haiku 5.5 GPT-6.2 Astra GPT-6.2 Astra Pro GPT-6.2 Sol GPT-6.1 Terra GPT-6 Luna Gemini 4 Carbon Gemini 4 Neon Gemini 4 Hydrogen GLM-5.4 - ~750B Meta Muse Spark Open - 816B Qwen4-Max Baidu ERNIE 5.5 DeepSeek V4 Pro - 1.6T DeepSeek V4.1 Flash - 552B Kimi K3.1 Pro - ~2.8T Xiaomi MiMo-V2.6-Pro ByteDance Doubao-Seed-2.1-Pro MiniMax M4 - 2.74T Code Model Score ■ Gemini 4 Carbon (High) 1567 ■ Gemini 4 Neon (xHigh) 1558 ■ Gemini 4 Argon (High) 1554 ■ Claude Fable 5 (High) 1551 ■ Claude Opus 4.7 (High) 1551 ■ Muse Wonder (Max) 1549 ■ GPT-6 Astra (Max) 1548 ■ Claude Opus 4.6 (High) 1547 ■ Claude Opus 5.5 (High) 1547 ■ Claude Opus 4.6 1547 ■ Claude Opus 4.7 1546 ■ GPT-6.1 Sol (Max) 1544 ■ Muse Spark 1.2 (xHigh) 1541 ■ GPT-6.1 Terra (Max) 1541 ■ MiMo-V2.6-Pro 1539 ■ Kimi K3 (Max) 1537 ■ Kimi K3.1 Pro (Max) 1535 ■ Muse Spark 1.3 (Max) 1535 ■ Claude Fable 5.1 (Max) 1534 ■ Muse Spark 1.1 1533 ■ Claude Opus 4.8 (High) 1533 ■ GPT-5.6 Sol (xHigh) 1533 ■ Claude Opus 5 (High) 1532 ■ Claude Opus 4.5 (High, 32K, 20251101) 1530 ■ Gemini 3.8 Flash (High) 1530 Code Model Score ■ Gemini 4 Carbon (High) 1527 ■ Gemini 4 Argon (High) 1520 ■ Gemini 4 Neon (xHigh) 1512 ■ Muse Wonder (Max) 1512 ■ Claude Opus 5.5 (High) 1507 ■ Claude Fable 5 (High) 1504 ■ Claude Opus 4.6 (High) 1503 ■ Claude Fable 5.2 (Max) 1502 ■ Claude Fable 5.1 (Max) 1502 ■ Claude Opus 4.7 (High) 1501 ■ Gemini 3.8 Flash (High) 1498 ■ Muse Spark 1.3 (Max) 1498 ■ Claude Opus 4.6 1496 ■ Claude Opus 4.7 1494 ■ Muse Spark 1.2 (xHigh) 1493 ■ Muse Spark 1.1 1491 ■ Gemini 4 Hydrogen (xHigh) 1490 ■ Gemini 3.7 Flash (High) 1490 ■ Claude Opus 5 (High) 1490 ■ Muse Spark 1489 ■ Claude Opus 5 (Max) 1489 ■ Kimi K3 (Max) 1488 ■ Gemini 3.1 Pro Preview 1487 ■ Gemini 3 Pro 1486 ■ GPT-5.6 Sol (xHigh) 1485"
+    },
+    {
+      "index": 3,
+      "title": "Artificial Analysis Intelligence Index Artificial Analysis Intelligence Index",
+      "text": "Artificial Analysis Intelligence Index Artificial Analysis Intelligence Index https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index Dec 3 Cost Per Intelligence"
+    },
+    {
+      "index": 4,
+      "title": "Microsoft Freehand Beats Claude Code Microsoft Freehand beats",
+      "text": "Microsoft Freehand Beats Claude Code Microsoft Freehand beats Claude Code Striking result: Microsoft's Freehand scored higher than Claude Code, Codex and Gemini CLI in all 11 tests, averaging 5.1 points better at 49% lower cost Open-source MIT agent harness with a ~200-word prompt, one bash tool, self-edited memory, cost meter. Example: Terminal-Bench 4, Claude Opus 5.5, 61.9% at $3.38 versus Claude Code 54.9% at $4.91. Gives more freedom to models. Stronger models behave better. Weaker models still do better in Claude Code Only Mac or Linux (or WSL) at the moment (no MS Windows). CLI, WebUI, desktop app. No VS Extension yet https://arxiv.org/abs/2612.02442 https://github.com/microsoft/FreeHand https://huggingface.co/papers/2612.02442 https://microsoft.github.io/FreeHand/ AgentOpt Series - Microsoft Research Six open-source projects that make hand-designed parts of an AI agent learnable instead of fixed Each project has a paper, code and a project page, GitHub Skills are reusable procedures Training environments are tasks and verifiers for RL Evaluators are judges aligned with human preferences Harnesses cover prompts, tools, timeouts and memory https://microsoft.github.io/SkillOpt/agentopt/ https://agentoptimizer.github.io/agentopt/"
+    },
+    {
+      "index": 5,
+      "title": "Astra 6.2 Against Distillation Attacks How OpenAI Astra",
+      "text": "Astra 6.2 Against Distillation Attacks How OpenAI Astra 6.2 Reduced Success of Distillation Attacks OpenAI cut reasoning-extraction success from 54.0% (GPT-6 Astra) to 0.2% (GPT-6.2 Astra) for attacks on an earlier request. Achieved by using several layered defenses, not just one fix Adversarial training teaches the model to spot extraction attempts and refuse to reveal protected reasoning Input classifiers flag extraction prompts . Output classifiers scan messages and tool-call arguments, including streams. In multi-turn conversation, reasoning is included into response in encrypted form. It is tied to the conversation history. Rewriting an earlier message makes the API drop the reasoning that followed Other improvements: Reuse is limited across users, organizations and model families. Older models can't read the new reasoning. A pathway exposing another user's encrypted reasoning was closed. Campaign-level enforcement via account-network investigations and bans Note - the test aggregated six attacker models Note - same-turn attacks fell only from 22.9% to 0.9%. https://deploymentsafety.openai.com/gpt-6-2-astra-sol/distillation-mitigations"
+    },
+    {
+      "index": 6,
+      "title": "Claude Code \"Code Mode\" Claude Code \"Code Mode\"",
+      "text": "Claude Code \"Code Mode\" Claude Code \"Code Mode\" Claude writes one JavaScript script that chains many tool calls, instead of making one call at a time It is an experimental, opt-in feature, shipped in v2.1.323 on Nov 12 Scripts run commands in parallel, pass results between calls, and return only the output Claude needs. Used in interactive terminal sessions. It does not work in the VS Code panel, the Desktop app, or cloud sessions. set CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 and confirm on first use. Importance: faster, leaner agent workflows https://code.claude.com/docs/en/code-mode"
+    },
+    {
+      "index": 7,
+      "title": "OpenCode Browse 0.1.0 OpenCode Browse 0.1.0 It is",
+      "text": "OpenCode Browse 0.1.0 OpenCode Browse 0.1.0 It is an MCP server and Chromium browser extension It lets coding agents control your existing browser session It was rewritten in Rust to use 25x less memory and be 23x smaller without relying on Playwright The program is roughly 4.3 MB, and each connection drops from about 190 MB to about 5.6 MB https://opencode.ai/product/browse It works with Chrome, Edge, Brave, Arc, Vivaldi, Opera and Chromium It also works with Claude Code, Cursor, Codex and Zed. The old Node and Playwright version was heavy, and it launched fresh browsers with no logins. The new Rust rewrite drops Playwright and exposes browser actions directly as agent tools Agents can also take screenshots, capture HAR network logs and use site allow lists https://github.com/anomalyco/browse"
+    },
+    {
+      "index": 8,
+      "title": "Amazon Ergo Open-Weight AI Model Amazon Ergo Open-Weight",
+      "text": "Amazon Ergo Open-Weight AI Model Amazon Ergo Open-Weight AI Model 1.1 Trillion params MoE (55B active params per token) 1M-token context; 400+ output tokens per second on Amazon Bedrock Amazon's first internally developed open-weight model Weights are on Hugging Face Pricing $1 / $3 in/out per 1M tokens Ranks first among US open-weight models on 7 coding benchmarks 3.5x faster than Opus 5.5 at 1/10 the cost on Amazon's coding test Large model-as-a-service providers require a separate agreement https://aws.amazon.com/products/ergo/ https://www.aboutamazon.com/amazon-ergo https://huggingface.co/Amazon-FMR/Ergo Alibaba Qwen 4 35B-A3B for local agents Multimodal MoE: 35B params, 3.8B active per token, 256 experts Text, image and video in, text out 1M -token context Matches 125B Qwen 3.8 Flash Next on coding and tool use 4 thinking levels: xhigh, high, low, off Apache 2.0, day-0 support in llama.cpp, vLLM, SGLang, MLX Run it: ollama run qwen4 or ollama launch claude --model qwen4 https://huggingface.co/blog/qwen4"
+    },
+    {
+      "index": 9,
+      "title": "Weekly videos every Friday Weekly videos every Friday",
+      "text": "Weekly videos every Friday Weekly videos every Friday 7.74K subscribers, 408 videos 1. Subscribe to this channel https://www.youtube.com/@lev-selector 2. Download slides from GitHub using links under the videos 3. Please pause the video - and answer the pinned question in comments under the video"
+    },
+    {
+      "index": 10,
+      "title": "AI News Gemini Robotics 2.5: 96% Factory Run",
+      "text": "AI News Gemini Robotics 2.5: 96% Factory Run It helped Apptronik's Apollo 2 humanoid sort and pack car parts with a 96% success rate on Mercedes-Benz production lines A vision-language-action model controls the hands and arms Gemini Robotics ER tracks the multi-step workflow Tested on over 200 tasks, including tying bows and pipetting. Improved success rate, speed, safe completion It is still a POC - showing possibility of moving general-purpose robots toward industrial use https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/ CLI-Anything: Agent-Ready Software https://github.com/HKUDS/CLI-Anything - 68K stars since March By HKUDS ( Hong Kong University Data Science Lab) Open-source Claude Code plugin that generates command-line interfaces from a program's source code. Agents call CLI commands for tools (GIMP, Blender, OBS) Works with Claude Code, Codex, Cursor, OpenClaw https://clianything.org https://clianything.cc"
+    },
+    {
+      "index": 11,
+      "title": "AI News Nvidia GTC Conference Nov 30 -",
+      "text": "AI News Nvidia GTC Conference Nov 30 - Dec 3 Kyber Galaxy, a Vera Rubin NVL72 data center system redesigned with SpaceX for orbital computing, launching in 2027 (72 Rubin GPUs and 36 Vera CPUs) Nemotron 4 open models (Ultra, Super, and Lightning). Super in early 2027 NVIDIA claims up to 5x higher throughput on coding, math and multilingual benchmarks, without naming the baseline An 8B Nemotron 3.5 Decision model for routing lands in mid-December OpenShell secure agent runtime - contains AI agents so they cannot escalate privileges or escape their environment. NVIDIA calls it the \"three point seat belt for agents.\" https://www.nvidia.com/gtc/dc/ https://blogs.nvidia.com/gtc-washington-dc-2026-news/ https://nvidianews.nvidia.com/ Bare-Metal Qwen3 in 24KB Assembly OS A 24KB pure x86-64 assembly OS boots in 74-94 ms It runs Qwen3-0.6B up to 54% faster than Linux llama.cpp By Alexey Fateev (alesha-pro) He deleted Linux and wrote a Multiboot OS from scratch in NASM, with no C, Rust or libc. It has SMP, VGA, PS/2 and serial I/O, and live multi-turn chat. Benchmarked on an AMD EPYC 7642, also run on a Proxmox VM. OS overhead slows LLM inference. The minimal OS maps the model weights directly from RAM. The OS is about 28K times smaller than the model. Gains ranged from 31% to 54%, and a 14KB Linux build is also available. https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "index": 12,
+      "title": "AI News Gemini API \" Tool Retrieval Plus\"",
+      "text": "AI News Gemini API \" Tool Retrieval Plus\" Code Mode - 95% less tokens Combining Gemini API tool retrieval with code mode cut one agent's input from 564K tokens to 30K on the same task. Problem: MCP servers add hundreds of tool definitions to the context window, and tool selection accuracy drops as the list grows. Solution: Tool search with defer loading loads only the tools the model asks for. A run-code sandbox keeps raw results out of context. Example: Counting open tickets for gold-tier European customers and posting the counts to Slack. Input was 564K tokens with all tools loaded, 326K with deferred tools, and 30K with both. Also - Google's file slicing loads only the needed PDF pages or spreadsheet ranges . Tool retrieval is in preview on the Interactions API only. Loaded tools stay loaded. Use an isolated sandbox in production. https://ai.google.dev/gemini-api/docs https:// blog.cloudflare.com https:// anthropic.com/engineering"
+    },
+    {
+      "index": 13,
+      "title": "AI News Use Gemini 4 Neon to Configure",
+      "text": "AI News Use Gemini 4 Neon to Configure Claude Code https://www.youtube.com/watch?v=jYRGlVpwSIk Gemini 4 Neon (in Antigravity) audited a user's Claude projects and conversations and fixed the setup, with an immediate improvement in Claude's output. Neon scanned the Claude conversations and found bad patterns, contradictions, and misused auto-compact. It also found too many subagents and heavy use of the Superpowers plugin. A stale CLAUDE.md  was still referencing a project from 1.5 years ago Musk's Grockbot Hands Tasks to Rival AIs Elon Musk (USA, SpaceX/xAI) said on Nov 27 that Grockbot , Grok's paid cloud agent, routes each task to whichever model does it best . He named Anthropic's Opus and Gemini Neon as examples Google added a \"swarm\" command to its Antigravity coding app, with a coordinator, workers, a verifier and a monitor Abacus AI's Deep Agent swarm puts Gemini 4 Neon, Claude Fable 5.2 and GPT 6.2 Astra together on one job . https://abacus.ai https:// x.com/elonmusk https:// antigravity.google https://www.youtube.com/watch?v=zaG0CB8ecM8 - video"
+    },
+    {
+      "index": 14,
+      "title": "AI News MCP's Evolution: Docs, Skills, Agentic Servers",
+      "text": "AI News MCP's Evolution: Docs, Skills, Agentic Servers MCP launched in Nov 2024 as an open standard for connecting AI assistants to external systems It exposes 3 things: tools (actions), resources (data) and prompts (templates) As servers grew, context bloat became a problem, especially from tool definitions Developers adopted progressive disclosure : load a list or index first , then fetch details only for what is needed. MCP then expanded from serving data to operating apps and SaaS , giving agents live, authenticated access to real systems. Procedural know-how emerged as a separate companion layer:  Agent Skills, which are folders with instructions plus optional scripts MCP provides reach and Skills provide procedure . They complement each other, and a server can ship its own skill. A further trend is servers with AI behind them (an agent inside MCP) MCP had a built-in sampling feature to let MCP server borrow the client's LLM, but it was deprecated in July 2026 (because of complexity and safety) When To Create MCP Server : when several clients (your app, IDEs, desktop assistants) need the same capabilities; when other teams or outside agents consume it through a standard, versioned interface; for remote, centralized access with authentication, permissions, audit logs and approvals; to isolate credentials and risky operations from the agent. When You Don't need your own MCP Server: for one app, one developer, one agent framework on one machine; when tools are simple functions and skills are local files."
+    },
+    {
+      "index": 15,
+      "title": "AI News 2027 Developer Tech Trends - @Fireship",
+      "text": "AI News 2027 Developer Tech Trends - @Fireship Jobs : Over 150,000 tech layoffs in nine months, up 54%. Entry-level roles are scarce, but overall postings are rising. Open-source slop : AI-generated pull requests overwhelm maintainers. Some projects ban AI. Disposable software : AI-built custom tools keep eroding SaaS. Zero-dependency minimalism : npm attacks and hallucinated packages push devs to generate their own utilities. Rust, Python and JavaScript dominate. Agents : Swarms, sub-agents and agent loops are mainstream. 90% of developers use AI agents weekly. Year of the harness : Frontier models are nearly interchangeable, so specialized, compliant harnesses matter more. Ramageddon : AI memory demand has pushed RAM prices up sharply. Micron expects the shortage to last through 2027. Self-hosting : Cheap rented VPS servers with tools like Coolify host vibe-coded apps. Space data centers : SpaceX, Google and StarCloud are pursuing orbital computing. Vulnerability hunger games : AI finds vulnerabilities at massive scale. AI-built zero-days have appeared, and curl ended its bug bounty. Robots : About 50,000 humanoids are shipping this year. Tesla, Unitree and 1X lead, but capable home robots are still years away. https://www.youtube.com/watch?v=sPGzM3ktJVE"
+    },
+    {
+      "index": 16,
+      "title": "AI News MCP servers can now ship skills,",
+      "text": "AI News MCP servers can now ship skills, tasks and file uploads Skills : a server ships step-by-step instructions next to its tools; Users approve each skill; updates go live without reinstalling Tasks run long background jobs without blocking Claude Elicitation - pauses to ask user before spending money or deleting data Files go straight to the server, skipping the context window Tool search cuts context use by over 85% with many servers https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one"
+    },
+    {
+      "index": 17,
+      "title": "AI News Z.ai GLM-5.4 Loops Layers Twice 78",
+      "text": "AI News Z.ai GLM-5.4 Loops Layers Twice 78 stored layers. Layers 27 to 54 (28 layers) run twice, so each token passes through 106 layer applications This is called \"Loop Transformer\". Looping reuses weights, with gates and a shared KV cache keeping memory low. It is converted from the GLM-5 base It adds vision and targets \"Generalized Coding\", such as code review, video, games and CAD. Available via GLM Coding Plan, ZCode and Z.ai Chat. The API is still pending Z.ai claims quality comparable to 2T-3T models from 750B params. This is unverified, and sequential loops slow generation. https://z.ai/blog/glm-5.4 https://docs.z.ai/guides/llm/glm-5.4"
+    },
+    {
+      "index": 18,
+      "title": "AI News Hermes Agent 24/7 on Hostinger Hermes",
+      "text": "AI News Hermes Agent 24/7 on Hostinger Hermes Agent - a free open-source agent from Nous Research Install Hermes in one click on a Hostinger KVM2 VPS (2 vCPU, 6 GB RAM, 80 GB NVMe). Connect Telegram, OpenAI OAuth, Nous Portal or Hostinger's AI router. Features: multi-model delegation, cron jobs, self-improving skills, locked skills via Curator, MCP, and over 1,500 plugins. Runs automations 24/7 on a VPS, even when your laptop is closed https://www.hostinger.com/applications/hermes-agent https://github.com/nousresearch/hermes-agent - 267K stars Bend 2 - Laws Block AI Bugs https://www.bend-lang.com Bend makes certain bugs mathematically impossible to ship You write laws, and an AI agent writes the proofs Bend is a fast language with C speed, CUDA parallelism, Lean-style proofs and Python syntax Tests and fuzzing show bugs but never prove they are absent Solution - LAWS.  bend states rules that hold for every input. The checker rejects code that breaks them Using Bend make formal verification feasible at scale using AI agents https://github.com/bendlang/bend https://www.anthropic.com/research/formal-verification https://www.youtube.com/watch?v=c7k3ehM3oWI - video"
+    },
+    {
+      "index": 19,
+      "title": "AI News OpenAI proposes caps on how smart",
+      "text": "AI News OpenAI proposes caps on how smart AI can get Altman and Brockman published \"People must remain in control of the future\" on Nov 30 Proposes an evolving cap on superintelligence relative to humans, raised as safety methods improve Safeguards must be shown before each capability threshold Uses perplexity as the shared measure, \"our closest approximation of model IQ\" \"We would rather never build superintelligence than build it in a way that surrenders humanity's control\" Asks every top lab to take the same pledge; names no numbers or enforcer https://openai.com/index/people-must-remain-in-control-of-the-future/ https://openai.com/index/perplexity-and-intelligence/ Plato's Key: one rotation lets LLMs read each other's minds Stanford Hazy Research tested the Platonic Representation Hypothesis Separately trained LLMs learn geometrically similar internal representations A rotation plus one global scale , fit in closed form, maps one model's states into another's No gradient descent or fine-tuning needed Median transfer of 41% across 20 model pairs Also recovers 18% of facts a model stores but cannot recall https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "index": 20,
+      "title": "AI News Discovery Loop Raises $1.2B Seed Co-founded",
+      "text": "AI News Discovery Loop Raises $1.2B Seed Co-founded by ex-Google chief scientist Jeff Dean with Sanjay Ghemawat, Oriol Vinyals and Quoc Le. The Company was founded in August. Approach: AI agents run and learn from automated experiment loops, starting with machine learning and moving to science and engineering . Company reports over 5,000 loops run so far. https://discoveryloop.com https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/ https://www.axios.com/2026/12/02/discovery-loop-google-jeff-dean DeepMind CellGemma predicts how cells respond to drugs Open model that predicts how human cells respond to drugs, gene edits and immune signals Built on Gemma 4 E4B, Apache 2.0, runs on one workstation GPU Trained on more than 564 million cell states; the previous model needed 27B parameters Recovers 48.9% of the gene-expression signal vs 32.7% for a baseline, across 32 settings (DeepMind's numbers) Lab test: screened 15,000 drugs virtually and found compounds that made resistant thyroid tumor cells vulnerable to immune therapy On Hugging Face, Colab and AI Studio https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/"
+    },
+    {
+      "index": 21,
+      "title": "AI News Meta opens orders for the $299",
+      "text": "AI News Meta opens orders for the $299 Muse Charm Palm-sized device that runs Meta's Muse agent without a phone 2-inch touchscreen, front and back cameras, fingerprint button, up to 24 hours of battery Comes with a free year of Verizon 5G OpenAI's Jony Ive device is not due until 2027 https://digitaltrends.com/cool-tech/meta-wants-300-for-a-keychain-that-talks-to-its-ai Claude Security plugin scans code with several agents Anthropic's plugin runs a multi-agent vulnerability scan inside Claude Code Agents verify each finding independently and suggest patches Triages SARIF reports from CodeQL, Semgrep or Snyk and filters out false positives Attack-surface analysis finds dead endpoints, unused auth flows and dormant code that still takes input Writes patch files you apply yourself; it never applies them Install: /plugin install claude-security@claude-plugins-official Needs API billing, not a Pro plan ; scans are token-heavy, so measure cost first https://code.claude.com/docs/en/claude-security"
+    },
+    {
+      "index": 22,
+      "title": "AI News Agent Memory - Raw Logs Win",
+      "text": "AI News Agent Memory - Raw Logs Win Problem : memory systems compress experience early and lose task-relevant detail. Solution : keep an immutable event log and defer compression until query time . Add cached views and an index on top. Accuracy rises with model strength . Dreaming wikis help weak models but add nothing on top models. An agent running SQL and full-text search over its own raw event log matched or beat specialised memory systems on major benchmarks scoring 85.7% on DolphinBench for $4.73 versus Mem0's 70.7% for $96.21 https://hatchery.build/blog/the-bitter-lesson-for-agent-memory https://hatchery.build/blog"
+    },
+    {
+      "index": 23,
+      "title": "AI News NSA and 9 tech firms urge",
+      "text": "AI News NSA and 9 tech firms urge a move to post-quantum crypto now NSA, CISA and the White House cyber office told national security system owners to switch immediately They cite cryptography findings that frontier AI labs disclosed privately Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle and SpaceX signed a joint statement of support Cloudflare CEO: assume anything using RSA or elliptic curves is at risk Government says the threat is not yet immediate or widespread Cloudflare: 73% of human traffic to its network already uses post-quantum encryption https://tbpn.substack.com/p/nsa-and-frontier-labs-issue-a-joint OpenAI Dots agents come to the $20 ChatGPT Plus plan Dots are always-on agents that keep working after you close the app Moved from the $200 plan to $20 plan (\"Plus\" plan) Dots can watch prices and deliveries, login using 1Password, buy via ChatGPT Wallet after approval Reachable from ChatGPT, Slack, phone calls or text Connect to 10,000+ plugins such as Figma, HubSpot and Atlassian Created on desktop only; no separate API yet https://theaibreak.substack.com/p/openais-dots-agent-goes-worldwide"
+    },
+    {
+      "index": 24,
+      "title": "AI News AWS - Claude and OpenAI models",
+      "text": "AI News AWS - Claude and OpenAI models can run in your own data center AWS ships and runs the hardware at Client's Building Setup takes 3 to 6 months Same Bedrock API; prompts and outputs stay on site Claude Opus, Sonnet, Haiku, Fable and Managed Agents available; OpenAI also launched GPT-6.2 Cyber with up to $25M in AWS credits for defenders https://alphasignal.ai/email/54b6f78676b33d3b Google releases Gemini 4 Live and Live Translate Gemini 4 Live is a real-time voice and video model Starts answering in 0.39 s, over 3x faster than Gemini 3.8 Live Live Translate handles live speech translation in 70+ languages Can offer help on its own during live video A version for smart glasses is planned https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "index": 25,
+      "title": "AI News AI-assisted cyberattacks swamp incident response teams",
+      "text": "AI News AI-assisted cyberattacks swamp incident response teams Reuters surveyed 16 security, tech and insurance firms about October Most saw breaches rise 30% to 100% ; Sygnia saw attacks triple GuidePoint got five times as many calls ; some teams turned victims away An AI-enabled attack took UK welfare (DWP) systems offline ; no data stolen Perplexity blocked an agent that sent 48,000 API requests in 13 minutes to steal tokens DoorDash cuts LLM web search cost 98% with an MCP gateway Decoupled Search Grounding moves search out of the model provider's API One MCP-compatible gateway with 5 search providers , caching and fallbacks On 8K retail queries: 93.9% accuracy vs 93.4% for native search Search cost fell more than 98% Across 5 models, within 1.6 points of native at about 11x lower cost DoorDash's own evals; native search still wins on fresh news questions"
+    },
+    {
+      "index": 26,
+      "title": "AI News MiniMax M4 - 2.74T-params multimodal model",
+      "text": "AI News MiniMax M4 - 2.74T-params multimodal model MoE 2.74T total, 66B active,  1M-token context API price: $0.80 / $3.10  in/out Sparse attention in all 68 layers cuts KV cache 4x; decode up to 8x faster, per MiniMax Runs on Huawei 950DT chips Weights promised \"within the next few weeks\" https://minimax.io/blog/m4 FLUX 3.1 Image makes a 1 MP picture in 3 seconds Black Forest Labs: 1 MP in 3 sec, 16 MP (4K) in under 15 sec Edits in 4 sec, with masks, multiple references and text editing Price per 1 MP image: $0.015 fast mode, $0.030 quality mode Up 14 places from FLUX 3 on the Artificial Analysis image arena Scores above Google's Nano Banana 2.1 Available in Image Studio and the BFL API https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "index": 27,
+      "title": "AI News PixelRAG: retrieval over web page screenshots,",
+      "text": "AI News PixelRAG: retrieval over web page screenshots, not text Berkeley paper: web screenshots beat parsed text for RAG Pages, PDFs and images become screenshot tiles, embedded by a LoRA-tuned Qwen3-VL-Embedding-2B Problem: HTML parsing discards tables, charts and layout Solution: create embeddings from screenshots Result - Accuracy improves by up to 18% ! Free hosted index of 8.28M Wikipedia pages, no API key Apache 2.0, pip install pixelrag https://github.com/StarTrail-org/PixelRAG - 11.4k GitHub stars https://arxiv.org/abs/2606.28344 Cognition (Devin) raises $3B+ at a $78B valuation Valued at $48B in Sept, $26B in May Arr grew from $900M in Sept to over $1.4B Daily merged Devin PRs rose 95% https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+    },
+    {
+      "index": 28,
+      "title": "AI News Geoffrey Hinton: AI Will Replace Workers",
+      "text": "AI News Geoffrey Hinton: AI Will Replace Workers Nobel laureate Geoffrey Hinton says replacing workers is the only way Big Tech can recoup its huge AI investments Hinton, \"God Father of AI\", British-Canadian, University of Toronto, ex-Google for ten years A video compiles his 2025 interviews, including LBC (UK), The Diary of a CEO (June), a Canadian science talk (March) and a November TED conversation. Problem: AI now replaces intelligence, as machines once replaced muscle Solutions: universal basic income, taxing AI agents, fairer capital-gains tax, and trades like plumbing He expects superintelligence within 10-20 years. https://www.cs.toronto.edu/~hinton/ https://www.nobelprize.org/prizes/physics/2024/hinton/facts/ https://www.youtube.com/watch?v=p0vCKeA3rNQ - video"
+    },
+    {
+      "index": 29,
+      "title": "Jobs and Layoffs https://layoffs.fyi https://trueup.io/layoffs Tech Layoffs by",
+      "text": "Jobs and Layoffs https://layoffs.fyi https://trueup.io/layoffs Tech Layoffs by year (US only): 162.4K in 2026 (as of Dec 3, 2026) 123K in 2025 154K in 2024 266K in 2023 165K in 2022 https://layoffs.fyi The Tech Layoff Tracker In 2026: 206,817 people laid off (652 per day) In 2025: 245,953 people laid off (674 per day) In 2024: 238,461 people laid off (653 per day) https://trueup.io/layoffs SAP - 10K people in November"
+    },
+    {
+      "index": 30,
+      "title": "About the Speaker Lev Selector, Ph.D. 40+ years",
+      "text": "About the Speaker Lev Selector, Ph.D. 40+ years of software engineering, data science, and building teams (hiring, training, and managing) Ph.D. in mathematical modeling and computer simulations Interests: Generative AI, using LLMs with your data, local AI for local private data, cloud architecture, fin-tech, application security Find and connect: LinkedIn, GitHub, YouTube, Google https://eais.ai"
+    },
+    {
+      "index": 31,
+      "title": "Thank You! Videos of every seminar are on",
+      "text": "Thank You! Videos of every seminar are on YouTube https://www.youtube.com/@lev-selector Slides on GitHub. Click a pptx file, then the download button on the right https://github.com/lselector/seminar Slides on Google Drive https://drive.google.com/drive/folders/1dmj00iilSP-JYmriMUUaHCKz5X54e3UX?ths=true"
+    }
+  ],
+  "points": [
+    {
+      "claim": "AI News - Dec 4, 2026 A 24KB",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 1,
+      "slideTitle": "AI News - Dec 4, 2026 A 24KB",
+      "source": "slide"
+    },
+    {
+      "claim": "Starting Elo rating = 1000 https://en.wikipedia.org/wiki/Elo_rating_system \"LM Arena\"",
+      "topic": "claude",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 2,
+      "slideTitle": "Starting Elo rating = 1000 https://en.wikipedia.org/wiki/Elo_rating_system \"LM Arena\"",
+      "source": "slide"
+    },
+    {
+      "claim": "Artificial Analysis Intelligence Index Artificial Analysis Intelligence Index",
+      "topic": "benchmarks",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 3,
+      "slideTitle": "Artificial Analysis Intelligence Index Artificial Analysis Intelligence Index",
+      "source": "slide"
+    },
+    {
+      "claim": "Microsoft Freehand Beats Claude Code Microsoft Freehand beats",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 4,
+      "slideTitle": "Microsoft Freehand Beats Claude Code Microsoft Freehand beats",
+      "source": "slide"
+    },
+    {
+      "claim": "Astra 6.2 Against Distillation Attacks How OpenAI Astra",
+      "topic": "openai",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 5,
+      "slideTitle": "Astra 6.2 Against Distillation Attacks How OpenAI Astra",
+      "source": "slide"
+    },
+    {
+      "claim": "Claude Code \"Code Mode\" Claude Code \"Code Mode\"",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 6,
+      "slideTitle": "Claude Code \"Code Mode\" Claude Code \"Code Mode\"",
+      "source": "slide"
+    },
+    {
+      "claim": "OpenCode Browse 0.1.0 OpenCode Browse 0.1.0 It is",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 7,
+      "slideTitle": "OpenCode Browse 0.1.0 OpenCode Browse 0.1.0 It is",
+      "source": "slide"
+    },
+    {
+      "claim": "Amazon Ergo Open-Weight AI Model Amazon Ergo Open-Weight",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 8,
+      "slideTitle": "Amazon Ergo Open-Weight AI Model Amazon Ergo Open-Weight",
+      "source": "slide"
+    },
+    {
+      "claim": "Weekly videos every Friday Weekly videos every Friday",
+      "topic": "general",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 9,
+      "slideTitle": "Weekly videos every Friday Weekly videos every Friday",
+      "source": "slide"
+    },
+    {
+      "claim": "AI News Gemini Robotics 2.5: 96% Factory Run",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 10,
+      "slideTitle": "AI News Gemini Robotics 2.5: 96% Factory Run",
+      "source": "slide"
+    },
+    {
+      "claim": "AI News Nvidia GTC Conference Nov 30 -",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 11,
+      "slideTitle": "AI News Nvidia GTC Conference Nov 30 -",
+      "source": "slide"
+    },
+    {
+      "claim": "AI News Gemini API \" Tool Retrieval Plus\"",
+      "topic": "agents",
+      "videoSeconds": null,
+      "videoUrl": null,
+      "slideIndex": 12,
+      "slideTitle": "AI News Gemini API \" Tool Retrieval Plus\"",
+      "source": "slide"
+    }
+  ]
+}
